@@ -342,7 +342,7 @@ datadog-terraform/
 
 開発者にも積極的に設定に関わってほしいという思想があり、Terraformに慣れていないメンバーも多いため、ローカルmoduleをできる限り使わないようにしました。
 
-@[card](https://speakerdeck.com/mizzy/yapc-fukuoka-2025?slide=38)
+@[card](https://speakerdeck.com/mizzy/yapc-fukuoka-2025)
 
 #### 7-2-2. GitOpsでのCI/CD
 
