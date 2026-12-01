@@ -340,6 +340,10 @@ datadog-terraform/
 │   └── variable/        # 複数のstateから参照する定数
 ```
 
+開発者にも積極的に設定に関わってほしいという思想があり、Terraformに慣れていないメンバーも多いため、ローカルmoduleをできる限り使わないようにしました。
+
+@[card](https://speakerdeck.com/mizzy/yapc-fukuoka-2025)
+
 #### 7-2-2. GitOpsでのCI/CD
 
 Datadogの設定は、PRのマージで反映するGitOpsの形で変更しています。
