@@ -340,8 +340,7 @@ datadog-terraform/
 │   └── variable/        # 複数のstateから参照する定数
 ```
 
-開発者にも積極的に設定に関わってほしいという思想があり、Terraformに慣れていないメンバーも多いため、ローカルmoduleもできる限り使わないようにしました。
-こちらのスライドも参考にしています。
+開発者にも積極的に設定に関わってほしいという思想があり、Terraformに慣れていないメンバーも多いため、ローカルmoduleをできる限り使わないようにしました。
 
 @[card](https://speakerdeck.com/mizzy/yapc-fukuoka-2025?slide=38)
 
