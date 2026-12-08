@@ -76,6 +76,7 @@ SREとして働いているtakehiro1111です！
 | AWS  | ログ                     | Data Firehose + OpenSearch + Kibana    | Fluent Bitで送ったログをOpenSearchに集約して検索する            | OpenSearchの固定費が高い。Kibanaのテンプレート管理の工数も必要になる。                                         |
 | AWS  | ログ / 監視              | CloudWatch Logs + Lambda               | ERRORなどのログを検知してSlackに通知する                        | Lambdaのコード保守や、リトライ・冪等性の設計が必要。                                                           |
 | AWS  | ログ                     | CloudWatch Logs + Insights / Dashboard | CloudWatchのコンソールで検索・可視化する                        | ログ・メトリクス・トレースを横断して辿るのが難しい。  |
+| Google Cloud | 外形監視         | Cloud Monitoring                       | 稼働時間チェックでHTTPSのエンドポイントにリクエストを送ってURL監視をする | AWSとは別にGoogle Cloudのプロジェクトを管理する必要がある。                                                    |
 | SaaS | ログ / 監視 / メトリクス | Datadog                                | ログ・APM・インフラ・RUMを1つにまとめる                         | ツールとして魅力的だが、課金項目が多く、試算で約9〜13万円/月と他手段と比較するとコストが高くなる想定。         |
 | SaaS | ログ / 監視 / メトリクス | New Relic                              | 取り込みデータ量とユーザー数で課金                              | ユーザー数に応じた課金形態が合わなさそう。                                                                                   |
 | SaaS | ログ / 監視 / メトリクス | Mackerel                               | 国産の監視サービスで、日本語サポートがある                      | 調査時点では、APM・分散トレースはDatadog / New Relicほど充実していない印象。                                                     |
